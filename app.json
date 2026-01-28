@@ -1,16 +1,16 @@
 {
   "expo": {
-    "name": "SmartPark",
-    "slug": "smartpark",
+    "name": "parkon",
+    "slug": "parkon",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "smartpark",
+    "scheme": "parkon",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.smartpark.app",
+      "bundleIdentifier": "com.parkon.app",
       "infoPlist": {
         "NSLocationWhenInUseUsageDescription": "SmartPark needs your location to find nearby parking spots."
       }
@@ -24,8 +24,11 @@
       },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false,
-      "package": "com.smartpark.app",
-      "permissions": ["ACCESS_COARSE_LOCATION", "ACCESS_FINE_LOCATION"]
+      "package": "com.parkon.app",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
     },
     "web": {
       "output": "single",
